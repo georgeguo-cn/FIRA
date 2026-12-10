@@ -2,11 +2,11 @@
 Pytorch implementations for "Zoom-in: Multimodal Recommendation with Fine-grained Item Representation and Alignment"  
 
 ## Data  
-The interaction data is shared at `data/`.
+The interaction data is shared at `data/`. The modal features can be downloaded from Google Drive: [Baby/Sports/Microlens](https://drive.google.com/drive/folders/1_7T9WFIHAAPbcED1VJEBEGRHkP2JV9OR?usp=sharing).
+The data already contains text and image features extracted from Sentence-Transformers and CNN, as well as CLIP VIT_B/32 and CLIP VIT_B/16.
 
 ## Model
-The model implementation code is shared at `src/models/`. The modal features can be downloaded from Google Drive: [Baby/Sports/Microlens](https://drive.google.com/drive/folders/1_7T9WFIHAAPbcED1VJEBEGRHkP2JV9OR?usp=sharing).
-The data already contains text and image features extracted from Sentence-Transformers and CNN, as well as CLIP VIT_B/32 and CLIP VIT_B/16.
+The model implementation code is shared at `src/models/`. 
 
 ## Training logs and paramters
 The logs and parameters are shared at `src/log/` and `src/configs/`, respectively.
